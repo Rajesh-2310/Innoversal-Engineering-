@@ -1,0 +1,10 @@
+[
+  {
+    "id": "8caa5240-cb7e-4bc2-b314-10c60f1b54d1",
+    "name": "abc",
+    "email": "jshauryareddy@gmail.com",
+    "password": "$2b$10$eLEWrYfY88KV499OhSjR7Ogz/7pTDdNcNfl34L8BmmJ/WECSp.7aG",
+    "role": "participant",
+    "createdAt": "2026-03-04T10:53:28.045Z"
+  }
+]

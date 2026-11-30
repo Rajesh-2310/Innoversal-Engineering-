@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423046731921",
+    "project_id": "innoversal-5c135",
+    "storage_bucket": "innoversal-5c135.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423046731921:android:053905d91946acd160c730",
+        "android_client_info": {
+          "package_name": "com.company.innoversal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxVcA3Hv-sl_Ftx7Fc333QfKDq8lfGA6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
